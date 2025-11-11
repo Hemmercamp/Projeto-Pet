@@ -1,23 +1,63 @@
-# 🐶 Projeto Pet – *We Care About Your Pet*
+<h1 align="center">🐾 We Care - Pet Site</h1>
 
-## 📘 Descrição
-Esse foi o **primeiro projeto de site** que desenvolvi, com o objetivo de praticar **HTML e CSS**.  
-O foco foi entender a estrutura básica de um site, organização de conteúdo e aplicação de estilos visuais.  
+<p align="center">
+  <a href="https://hemmercamp.github.io/Projeto-Pet/" target="_blank">
+    <img src="https://img.shields.io/badge/🌐 Ver%20Projeto%20Online-blue?style=for-the-badge">
+  </a>
+</p>
 
-O resultado é uma página de exemplo para um **site fictício de cuidados com pets**, com uma interface simples e moderna.
+---
 
-## 🧱 Tecnologias utilizadas
-- HTML5  
-- CSS3  
+## 🧠 Sobre o projeto
+
+O **We Care - Pet Site** é um projeto desenvolvido com **HTML e CSS**, criado com o objetivo de treinar conceitos de **responsividade e layout moderno**.
+
+Ele simula uma landing page de uma clínica veterinária, com design limpo, cores suaves e foco em uma experiência acolhedora para o usuário.  
+O projeto foi desenvolvido como parte do aprendizado no curso **DevClub**.
+
+---
+
+## 🚀 Funcionalidades
+
+✅ Estrutura semântica e organizada em HTML  
+✅ Layout 100% responsivo  
+✅ Botões e seções estilizadas com hover  
+✅ Foco em design visual e tipografia moderna  
+✅ Compatível com desktop e dispositivos móveis  
+
+---
+
+## 🌐 Acesse o projeto online
+
+<p align="center">
+  <a href="https://hemmercamp.github.io/Projeto-Pet/" target="_blank">
+    <img src="https://img.shields.io/badge/🌐 Ver%20Projeto%20Online-blue?style=for-the-badge">
+  </a>
+</p>
+
+---
+
+## 🧩 Tecnologias utilizadas
+
+- **HTML5** → Estrutura da página  
+- **CSS3** → Estilização, layout e responsividade  
+
+---
 
 ## 🖼️ Layout do projeto
-![Preview do Projeto](./assets/preview.png)  
-*(Você pode substituir essa imagem pela sua captura de tela real, só salva como `preview.png` dentro da pasta `assets`.)*
 
-## 🚀 Como visualizar o projeto
-Basta abrir o arquivo `index.html` em qualquer navegador, ou utilizar a extensão **Live Server** do VS Code.
+<p align="center">
+  <img src="assets/preview.png" alt="Preview do projeto We Care Pet Site" width="700px">
+</p>
 
-## 🎯 Aprendizados
-- Estruturação de páginas com HTML.  
-- Aplicação de estilos com CSS.  
-- Posicionamento de elementos e uso de cores e fontes.  
+---
+
+## 👨‍💻 Autor
+
+Desenvolvido por **Emerson Eruédinos da Silva**  
+📧 [contatohemersonoficial@gmail.com](mailto:contatohemersonoficial@gmail.com)  
+💼 [GitHub - Hemmercamp](https://github.com/Hemmercamp)
+
+---
+
+⭐ *“Cada projeto é um novo passo na jornada de quem ama tecnologia.”*
